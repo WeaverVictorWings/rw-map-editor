@@ -203,3 +203,19 @@
 2026-11-28T06:12:44.268Z lint /home/claude/w8/out/美国内战_v78.tmx --rules /home/claude/wg/rules_us74.json
 2026-11-28T14:36:47.006Z lint /home/claude/w8/out/大亚洲战争_v0.8.tmx --rules /home/claude/wg/rules_asia3.json
 2026-11-28T14:36:52.194Z open /home/claude/w8/out/大亚洲战争_v0.8.tmx
+2026-12-03T06:05:16.301Z lint /mnt/user-data/attachments/00984055-ee17-547c-b5d8-843bad60d93b/a5097eb9-______v0.9.tmx --rules /home/claude/wg/rules_asia3.json
+2026-12-03T06:08:28.927Z lint /home/claude/w8/out/大亚洲战争_v0.8.tmx --rules /home/claude/wg/rules_asia3.json
+2026-12-03T07:12:19.345Z 
+2026-12-03T07:12:21.575Z strength /home/claude/w9/v09.tmx
+2026-12-03T07:16:16.298Z lint /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --rules /home/claude/wg/rules_asia3.json
+2026-12-03T07:16:23.244Z lint /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --rules /home/claude/wg/rules_asia3.json
+2026-12-03T07:16:30.913Z strength /home/claude/w9/out/大亚洲战争_v0.9.1.tmx
+2026-12-03T07:16:34.323Z strength /home/claude/w9/v09.tmx
+2026-12-03T07:16:34.579Z strength /home/claude/w9/out/大亚洲战争_v0.9.1.tmx
+2026-12-03T07:16:39.174Z open /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --secs 30
+2026-12-03T07:17:13.370Z scen /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --city 25 --team 7 --fail 1
+2026-12-03T07:17:15.553Z scen /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --city 34 --team 15 --fail 1
+2026-12-03T07:17:17.663Z scen /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --city 23 --team 10 --fail 1
+2026-12-03T07:18:09.080Z lint /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --rules /home/claude/wg/rules_asia3.json
+2026-12-03T07:18:14.706Z strength /home/claude/w9/out/大亚洲战争_v0.9.1.tmx
+2026-12-03T07:18:14.894Z open /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --secs 30
