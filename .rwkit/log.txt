@@ -219,3 +219,9 @@
 2026-12-03T07:18:09.080Z lint /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --rules /home/claude/wg/rules_asia3.json
 2026-12-03T07:18:14.706Z strength /home/claude/w9/out/大亚洲战争_v0.9.1.tmx
 2026-12-03T07:18:14.894Z open /home/claude/w9/out/大亚洲战争_v0.9.1.tmx --secs 30
+2026-12-04T05:03:34.311Z lint /home/claude/w9/out2/大亚洲战争_v0.9.2.tmx --rules /home/claude/wg/rules_asia3.json
+2026-12-04T05:03:39.906Z open /home/claude/w9/out2/大亚洲战争_v0.9.2.tmx --secs 40
+2026-12-04T05:03:40.903Z lint /home/claude/w9/out2/欧陆战争_v0.9.tmx --rules /home/claude/eu/rules_eu6.json
+2026-12-04T05:03:46.175Z open /home/claude/w9/out2/欧陆战争_v0.9.tmx --secs 40
+2026-12-04T05:03:46.966Z lint /home/claude/w9/out2/美国内战_v79.tmx --rules /home/claude/wg/rules_us74.json
+2026-12-04T05:03:54.084Z open /home/claude/w9/out2/美国内战_v79.tmx --secs 40
