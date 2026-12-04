@@ -5,7 +5,7 @@ sys.path.insert(0, '/home/claude/rw-map-editor/tools/mapgen')
 import tmxtext as tt
 from tmxtext import Tmx, reflow, fw
 
-tt.WIDTH, tt.MAXW = 33, 36   # 一行约 35 字
+tt.WIDTH, tt.MAXW = 27, 30   # 每行最多 30 字(用户说屏幕放不下 35 字)
 
 GOLD = '#FFD24A'
 
